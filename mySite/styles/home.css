@@ -26,13 +26,13 @@
     line-height: 1.6;
 }
 
-/* --- SECCIÓN 1: HERO / BANNER PRINCIPAL (ROLLOS GOFRADOS) --- */
-.hero-section.hero-gofrados {
+/* --- SECCIÓN 1: HERO / BANNER PRINCIPAL (BOLSAS LISAS Y TERMOCONTRAÍBLES - RECUADRO A LA DERECHA) --- */
+.hero-section.hero-lisas {
     width: 100%;
-    min-height: 900px;
-    background-image: url('../assets/img/gofrados-keep.jpg');
+    min-height: 950px;
+    background-image: url('../assets/img/Vacuum_Packaging_Machine.jpg');
     background-size: cover;
-    background-position: center right;
+    background-position: center left;
     background-repeat: no-repeat;
     position: relative;
     padding: 95px 24px 175px 24px;
@@ -42,17 +42,17 @@
     overflow: hidden;
 }
 
-.hero-section.hero-gofrados::before {
+.hero-section.hero-lisas::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(20, 26, 17, 0.45) 0%, rgba(20, 26, 17, 0.15) 50%, rgba(255, 255, 255, 0) 100%);
+    background: linear-gradient(270deg, rgba(20, 26, 17, 0.45) 0%, rgba(20, 26, 17, 0.15) 50%, rgba(255, 255, 255, 0) 100%);
     pointer-events: none;
     z-index: 1;
 }
 
 /* Transición continua suave en la parte inferior de la Foto 1 */
-.hero-section.hero-gofrados::after {
+.hero-section.hero-lisas::after {
     content: '';
     position: absolute;
     bottom: 0;
@@ -64,12 +64,12 @@
     z-index: 1;
 }
 
-.hero-gofrados .hero-container {
+.hero-lisas .hero-container-right {
     max-width: 1500px;
     width: 100%;
     margin: 0 auto;
     display: flex;
-    justify-content: flex-start;
+    justify-content: flex-end;
     position: relative;
     z-index: 2;
 }
@@ -142,13 +142,13 @@
     justify-content: center;
 }
 
-/* --- SECCIÓN 3: HERO BOLSAS LISAS MULTICAPA (RECUADRO A LA DERECHA) --- */
-.hero-section.hero-lisas {
+/* --- SECCIÓN 3: HERO ROLLOS GOFRADOS (RECUADRO A LA IZQUIERDA) --- */
+.hero-section.hero-gofrados {
     width: 100%;
-    min-height: 950px;
-    background-image: url('../assets/img/Vacuum_Packaging_Machine.jpg');
+    min-height: 900px;
+    background-image: url('../assets/img/gofrados-keep.jpg');
     background-size: cover;
-    background-position: center left;
+    background-position: center right;
     background-repeat: no-repeat;
     position: relative;
     padding: 175px 24px 80px 24px;
@@ -158,17 +158,17 @@
     overflow: hidden;
 }
 
-.hero-section.hero-lisas::before {
+.hero-section.hero-gofrados::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(270deg, rgba(20, 26, 17, 0.45) 0%, rgba(20, 26, 17, 0.15) 50%, rgba(255, 255, 255, 0) 100%);
+    background: linear-gradient(90deg, rgba(20, 26, 17, 0.45) 0%, rgba(20, 26, 17, 0.15) 50%, rgba(255, 255, 255, 0) 100%);
     pointer-events: none;
     z-index: 1;
 }
 
 /* Transición continua suave en la parte superior de la Foto 2 */
-.hero-section.hero-lisas::after {
+.hero-section.hero-gofrados::after {
     content: '';
     position: absolute;
     top: 0;
@@ -180,12 +180,12 @@
     z-index: 1;
 }
 
-.hero-lisas .hero-container-right {
+.hero-gofrados .hero-container {
     max-width: 1500px;
     width: 100%;
     margin: 0 auto;
     display: flex;
-    justify-content: flex-end;
+    justify-content: flex-start;
     position: relative;
     z-index: 2;
 }
@@ -598,16 +598,16 @@
 
 /* RESPONSIVIDAD */
 @media (max-width: 992px) {
-    .hero-section.hero-gofrados {
-        min-height: 600px;
-        padding: 60px 20px 130px 20px;
-        background-position: 70% center;
-    }
-
     .hero-section.hero-lisas {
         min-height: 600px;
-        padding: 130px 20px 60px 20px;
+        padding: 60px 20px 130px 20px;
         background-position: 30% center;
+    }
+
+    .hero-section.hero-gofrados {
+        min-height: 600px;
+        padding: 130px 20px 60px 20px;
+        background-position: 70% center;
     }
 
     .hero-lisas .hero-container-right {
@@ -660,13 +660,13 @@
         flex-direction: column;
     }
 
-    .hero-section.hero-gofrados {
+    .hero-section.hero-lisas {
         order: 1;
         min-height: auto;
         padding: 36px 16px 32px 16px;
     }
 
-    .hero-section.hero-lisas {
+    .hero-section.hero-gofrados {
         order: 2;
         min-height: auto;
         padding: 32px 16px 36px 16px;
