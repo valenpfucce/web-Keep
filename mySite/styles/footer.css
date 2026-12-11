@@ -31,36 +31,42 @@
 }
 
 .footer-brand {
-    grid-column: span 1;
+    grid-column: 1 / -1;
 }
 
 @media (min-width: 992px) {
     .footer-brand {
         grid-column: span 2;
-        padding-right: 40px;
+        padding-right: 16px;
     }
 }
 
 .footer-title {
     color: var(--color-blanco);
     font-family: var(--font-titulos);
-    font-size: 1.6rem;
+    font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: 0.5px;
     display: flex;
-    align-items: center;
+    align-items: baseline;
+    flex-wrap: nowrap;
     gap: 10px;
+    line-height: 1.2;
+}
+
+.footer-title .brand-name {
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .footer-title .brand-slogan {
-    font-size: 0.8rem;
+    font-size: 0.74rem;
     font-family: var(--font-header-menu);
     color: var(--color-secundario);
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 1.5px;
-    display: block;
-    margin-top: 4px;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
 }
 
 .footer-description {
@@ -214,10 +220,17 @@
     }
 
     .footer-title {
-        flex-direction: column;
-        align-items: center;
-        gap: 4px;
-        font-size: 1.4rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: baseline;
+        gap: 4px 8px;
+        font-size: 1.15rem;
+    }
+
+    .footer-title .brand-slogan {
+        font-size: 0.68rem;
+        letter-spacing: 0.5px;
     }
 
     .footer-description {
