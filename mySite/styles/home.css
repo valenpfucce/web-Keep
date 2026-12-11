@@ -199,9 +199,6 @@
     box-shadow: 0 16px 36px rgba(0, 0, 0, 0.16), 0 3px 10px rgba(0, 0, 0, 0.06);
     text-align: center;
     border-bottom: 4px solid var(--color-secundario);
-    border-top: 1px solid rgba(255, 255, 255, 0.85);
-    border-left: 1px solid rgba(255, 255, 255, 0.85);
-    border-right: 1px solid rgba(255, 255, 255, 0.85);
     transition: var(--transition-normal);
     display: flex;
     flex-direction: column;
